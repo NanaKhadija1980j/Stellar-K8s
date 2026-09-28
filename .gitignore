@@ -60,7 +60,6 @@ requirements.md
 CI_CD_REVIEW.md
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -123,3 +122,5 @@ charts/**/*.tgz
 # Local toolchain downloads
 .tools/
 
+config.bat
+node_modules
